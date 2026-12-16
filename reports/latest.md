@@ -1,14 +1,14 @@
-# Daglig oppdatering — mandag 14. desember 2026
+# Daglig oppdatering — onsdag 16. desember 2026
 
-Generert 2026-12-14 21:34 UTC.
+Generert 2026-12-16 00:43 UTC.
 
 ## Porteføljen
 
-**NOK 111 531,06** · dagen **+654,40 NOK (+0,59 %)**
+**NOK 111 576,72** · dagen **+4,24 NOK (+0,00 %)**
 
-- Aksjebevegelse: −559,05 NOK
-- Valutaeffekt (USDNOK +1,13 %): +1 213,45 NOK
-- Urealisert siden kjøp: +140,98 NOK (+0,13 %)
+- Aksjebevegelse: −341,37 NOK
+- Valutaeffekt (USDNOK +0,32 %): +345,61 NOK
+- Urealisert siden kjøp: +186,64 NOK (+0,17 %)
 - Kontanter: NOK 2 498,96
 
 Hele porteføljen er notert i USD, så USDNOK slår rett inn på avkastningen i kroner. Linjene over deler dagens endring i de to driverne.
@@ -17,14 +17,14 @@ Hele porteføljen er notert i USD, så USDNOK slår rett inn på avkastningen i 
 
 | Ticker | Kurs (USD) | Dag | Verdi (NOK) | Bidrag (NOK) | Avkastning | Vekt |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **TSLA** | 362,57 | +3,84 % | 21 828,26 | +1 040,69 | +5 679,10 (+35,2 %) | 19,6 % |
-| **CEG** | 235,70 | +4,32 % | 8 034,41 | +418,74 | −1 882,84 (−19,0 %) | 7,2 % |
-| **KO** | 93,43 | −0,80 % | 24 029,64 | +76,68 | +5 239,19 (+27,9 %) | 21,5 % |
-| **GOOG** | 263,04 | −0,66 % | 13 363,63 | +60,31 | −2 516,72 (−15,8 %) | 12,0 % |
-| **SOFI** | 12,45 | −2,28 % | 4 547,44 | −54,14 | −4 897,56 (−51,9 %) | 4,1 % |
-| **MP** | 34,00 | −3,49 % | 6 241,10 | −153,81 | −2 259,40 (−26,6 %) | 5,6 % |
-| **JPM** | 294,09 | −2,91 % | 17 453,96 | −322,80 | −475,95 (−2,7 %) | 15,6 % |
-| **META** | 659,14 | −4,03 % | 13 533,66 | −411,29 | +1 255,16 (+10,2 %) | 12,1 % |
+| **TSLA** | 366,18 | +1,00 % | 22 124,07 | +287,52 | +5 974,91 (+37,0 %) | 19,8 % |
+| **CEG** | 242,28 | +2,79 % | 8 288,10 | +250,64 | −1 629,15 (−16,4 %) | 7,4 % |
+| **KO** | 93,33 | −0,11 % | 24 089,37 | +50,60 | +5 298,92 (+28,2 %) | 21,6 % |
+| **META** | 657,72 | −0,22 % | 13 552,58 | +13,77 | +1 274,08 (+10,4 %) | 12,1 % |
+| **MP** | 33,18 | −2,41 % | 6 112,26 | −131,21 | −2 388,24 (−28,1 %) | 5,5 % |
+| **SOFI** | 12,04 | −3,29 % | 4 413,34 | −135,83 | −5 031,66 (−53,3 %) | 4,0 % |
+| **JPM** | 290,41 | −1,25 % | 17 296,90 | −163,68 | −633,01 (−3,5 %) | 15,5 % |
+| **GOOG** | 258,92 | −1,57 % | 13 201,14 | −167,57 | −2 679,21 (−16,9 %) | 11,8 % |
 
 ## Marked
 
@@ -32,180 +32,178 @@ Hele porteføljen er notert i USD, så USDNOK slår rett inn på avkastningen i 
 
 | Instrument | Nivå | Endring |
 | --- | ---: | ---: |
-| S&P 500 | 6 984,58 | −1,15 % |
-| Nasdaq Composite | 23 308,75 | −1,18 % |
-| Dow Jones | 48 499,55 | −1,01 % |
-| VIX | 24,61 | +5,85 % |
+| S&P 500 | 6 893,46 | −1,30 % |
+| Nasdaq Composite | 23 106,43 | −0,87 % |
+| Dow Jones | 47 713,51 | −1,62 % |
+| VIX | 25,40 | +3,21 % |
 
 ### Renter
 
 | Instrument | Nivå | Endring |
 | --- | ---: | ---: |
-| USA 10 år | 4,86 % | −2,4 bp |
-| USA 5 år | 4,70 % | −2,9 bp |
+| USA 10 år | 4,84 % | −2,0 bp |
+| USA 5 år | 4,67 % | −3,2 bp |
 
 ### Valuta
 
 | Instrument | Nivå | Endring |
 | --- | ---: | ---: |
-| USDNOK | 10,0569 | +1,12 % |
-| EURNOK | 10,8035 | +0,94 % |
+| USDNOK | 10,0931 | +0,32 % |
+| EURNOK | 10,8619 | +0,49 % |
 
 ### Råvarer
 
 | Instrument | Nivå | Endring |
 | --- | ---: | ---: |
-| Brent-olje | 84,77 | +0,00 % |
-| Gull | 3 684,20 | −1,59 % |
+| Brent-olje | 81,75 | −3,57 % |
+| Gull | 3 717,40 | +0,75 % |
 
 ## Selskapene
 
 ### TSLA — Tesla
 
-- **Analytikere:** Kjøp (43 analytikere) · kursmål 406,72 USD, +12,2 % fra dagens kurs
+- **Analytikere:** Kjøp (43 analytikere) · kursmål 406,72 USD, +11,1 % fra dagens kurs
 - **Nyheter:**
-  - [Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs](https://finance.yahoo.com/technology/articles/elon-musk-frames-robotaxi-cheaper-210442664.html) — Stocktwits, 0 t siden
-    Musk highlighted that robotaxis would be both more convenient and lower cost than vehicle ownership.
-    Kilde: <https://finance.yahoo.com/technology/articles/elon-musk-frames-robotaxi-cheaper-210442664.html>
-  - [Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices](https://www.investors.com/news/tesla-model-y-price-rivian-honda-hyundai-elon-musk-electric-vehicle/?src=A00220&yptr=yahoo) — Investor's Business Daily, 0 t siden
-    Tesla stock bounced about 4% on Monday.
-    Kilde: <https://www.investors.com/news/tesla-model-y-price-rivian-honda-hyundai-elon-musk-electric-vehicle/?src=A00220&yptr=yahoo>
-  - [Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump](https://www.investors.com/news/tesla-robotaxi-elon-musk-ai-texas-electric-vehicle-ev-cybercab/?src=A00220&yptr=yahoo) — Investor's Business Daily, 0 t siden
-    Tesla opened two new Supercharger stations in Austin, Texas reserved for robotaxis. The stock jumped about 4.5% on Monday, brushing off last weeks slump after calling off the SpaceX merger.
-    Kilde: <https://www.investors.com/news/tesla-robotaxi-elon-musk-ai-texas-electric-vehicle-ev-cybercab/?src=A00220&yptr=yahoo>
-  - [Elon Musk Calls Nvidia's Chips "the Best." So Why Is He Building His Own?](https://finance.yahoo.com/technology/ai/articles/elon-musk-calls-nvidias-chips-205102050.html) — Motley Fool, 0 t siden
-    Scaling AI chip supply is more about quantity than quality.
-    Kilde: <https://finance.yahoo.com/technology/ai/articles/elon-musk-calls-nvidias-chips-205102050.html>
+  - [Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Easier](https://finance.yahoo.com/markets/stocks/articles/musk-tesla-maintenance-costs-already-223911986.html) — TIKR, 2 t siden
+    Key TakeawaysOn Dec. 14, Elon Musk said Tesla’s maintenance costs are “already much lower” than survey data showing Tesla owners spend $5,655 on upkeep over 10 years.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/musk-tesla-maintenance-costs-already-223911986.html>
+  - [Tesla (TSLA) Gains As Market Dips: What You Should Know](https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gains-market-dips-214504766.html) — Zacks, 2 t siden
+    Tesla (TSLA) closed at $366.22 in the latest trading session, marking a +1.01% move from the prior day.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-gains-market-dips-214504766.html>
+  - [Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market](https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo) — Barrons.com, 3 t siden
+    Oracle rises after posting strong fiscal second-quarter earnings. It is lifting other AI stocks.
+    Kilde: <https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo>
+  - [Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?](https://finance.yahoo.com/markets/stocks/articles/musk-thanks-eu-voted-overwhelmingly-212045104.html) — TIKR, 3 t siden
+    Key TakeawaysEU member states voted to approve Tesla’s supervised FSD, and the European Commission plans to adopt its decision in January. To earn $1 billion a year from Europe at €99 a month, Tesla would need about 840,000 paying owners.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/musk-thanks-eu-voted-overwhelmingly-212045104.html>
 
 ### CEG — Constellation Energy
 
-- **Analytikere:** Kjøp (23 analytikere) · kursmål 336,86 USD, +42,9 % fra dagens kurs
-- **Utbytte:** 0,43 USD (ex-dato 16. nov), 0,72 % siste tolv måneder. Anslått neste ex-dato 16. feb.
+- **Analytikere:** Kjøp (23 analytikere) · kursmål 337,17 USD, +39,2 % fra dagens kurs
+- **Utbytte:** 0,43 USD (ex-dato 16. nov), 0,70 % siste tolv måneder. Anslått neste ex-dato 16. feb.
 - **Nyheter:**
-  - [How Will CEG's Capital Allocation Strategy Support Long-Term Growth?](https://finance.yahoo.com/markets/stocks/articles/cegs-capital-allocation-strategy-support-163800559.html) — Zacks, 4 t siden
-    Constellation Energy pairs generation investments with buybacks and dividend growth to support long-term earnings and shareholder returns.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/cegs-capital-allocation-strategy-support-163800559.html>
-  - [Constellation Energy vs. NextEra Energy: Which Stock Has the Stronger Investment Case?](https://finance.yahoo.com/markets/stocks/articles/constellation-energy-vs-nextera-energy-133452005.html) — Motley Fool, 7 t siden
-    Constellation's nuclear fleet and NextEra's Florida utility and renewables business take very different routes, and the trade-off between them matters for investors.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/constellation-energy-vs-nextera-energy-133452005.html>
-  - [Is Constellation Energy Riskier Than It Looks?](https://finance.yahoo.com/markets/stocks/articles/constellation-energy-riskier-looks-113048669.html) — Trefis, 10 t siden
-    If you own Constellation Energy, you watched the stock end Friday, December 11, at $225.93, its lowest close of the past year. Yet the company keeps signing long-term power deals with big tech buyers, and it raised its earnings outlook in November.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/constellation-energy-riskier-looks-113048669.html>
-  - [Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks.](https://finance.yahoo.com/technology/ai/articles/want-fortune-artificial-intelligence-start-185002662.html) — Motley Fool, 26 t siden
-    Artificial intelligence can't exist without what these three companies produce, and demand is only expected to increase from here.
-    Kilde: <https://finance.yahoo.com/technology/ai/articles/want-fortune-artificial-intelligence-start-185002662.html>
+  - [Constellation Energy (CEG) Stock May Look Reasonable After Fresh Nuclear Growth News](https://finance.yahoo.com/markets/stocks/articles/constellation-energy-ceg-stock-may-220937728.html) — Simply Wall St., 2 t siden
+    Constellation Energy has seen its share price fall sharply this year after a strong multi‑year run. That puts a fresh spotlight on whether today’s valuation still lines up with what the company is earning.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/constellation-energy-ceg-stock-may-220937728.html>
+  - [Constellation Energy Is Down 36% in 2026 Despite a 66% Earnings Jump: Sell, or Load Up?](https://finance.yahoo.com/markets/stocks/articles/constellation-energy-down-36-2026-203610613.html) — TIKR, 4 t siden
+    Key TakeawaysConstellation Energy is down 35. 6% this year and hit a 52-week low last week, even after a third-quarter beat and a second guidance raise.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/constellation-energy-down-36-2026-203610613.html>
+  - [Trump Media Stock Closes at an All-Time Low as Shareholders Approve a Fusion Merger](https://finance.yahoo.com/markets/stocks/articles/trump-media-stock-closes-time-174325936.html) — 24/7 Wall St., 7 t siden
+    Shareholders cheered the fusion pivot, yet the stock sank anyway. Behind the lopsided vote sit a cash-hungry partner, auditors with doubts, and a bank that refused to say the price was fair.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/trump-media-stock-closes-time-174325936.html>
+  - [Vistra Can’t Shake Its 2026 Slump: Why Wells Fargo Sees 55% Upside](https://finance.yahoo.com/markets/stocks/articles/vistra-t-shake-2026-slump-135159048.html) — TIKR, 10 t siden
+    Key TakeawaysWells Fargo kept its Overweight rating and $198 target on Vistra on Dec. 11.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/vistra-t-shake-2026-slump-135159048.html>
 
 ### KO — Coca-Cola
 
-- **Analytikere:** Kjøp (25 analytikere) · kursmål 100,64 USD, +7,7 % fra dagens kurs
+- **Analytikere:** Kjøp (25 analytikere) · kursmål 100,64 USD, +7,8 % fra dagens kurs
 - **Utbytte:** 0,53 USD (ex-dato 1. des), 2,27 % siste tolv måneder. Anslått neste ex-dato 4. mar.
 - **Nyheter:**
-  - [Procter & Gamble Is Up 20% in 2026: Is Its Dividend Still Worth Buying?](https://finance.yahoo.com/markets/stocks/articles/procter-gamble-20-2026-dividend-210120829.html) — TIKR, 0 t siden
-    Key TakeawaysProcter & Gamble stock is up 20% in 2026. Nearly all of that came after its Oct.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/procter-gamble-20-2026-dividend-210120829.html>
-  - [Who really measures AI risk? Lessons and takeaways from a recent Amodei interview](https://finance.yahoo.com/video/who-really-measures-ai-risk-lessons-and-takeaways-from-a-recent-amodei-interview-184143405.html) — Yahoo Finance Video, 2 t siden
-    The Market Hang host and "The Buy Side" Author, Turney Duff, and his panel of experts take a closer look at Anthropic's (ANT) upcoming share lockup release and list their takeaways from the "60 Minutes" interview with CEO Dario Amodei.
-    Kilde: <https://finance.yahoo.com/video/who-really-measures-ai-risk-lessons-and-takeaways-from-a-recent-amodei-interview-184143405.html>
-  - [2 Consumer Staples Stocks Flash Overvaluation Signals After Powerful 2026 Rallies](https://finance.yahoo.com/markets/stocks/articles/2-consumer-staples-stocks-flash-153000138.html) — MarketBeat, 6 t siden
-    Consumer staples stocks Coca-Cola and Estée Lauder have rallied in 2026, but rising valuations, slowing growth forecasts, and weakening technical signals raise questions about further upside.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/2-consumer-staples-stocks-flash-153000138.html>
-  - [CORPWATCH: Russia's Putin spares Coca-Cola bottler Multon at Trump's request](https://finance.yahoo.com/economy/policy/articles/corpwatch-russias-putin-spares-coca-142132218.html) — IntelliNews, 7 t siden
-    Vladimir Putin has kept Coca-Cola's former Russian bottling business out of state hands after Donald Trump asked him to, Vedomosti reported on December 11. 'President Trump recently asked us not to place Coca-Cola's assets under external management, and we met him halfway,' Putin said during his 'Year in Review'…
-    Kilde: <https://finance.yahoo.com/economy/policy/articles/corpwatch-russias-putin-spares-coca-142132218.html>
-
-### GOOG — Alphabet
-
-- **Analytikere:** Sterkt kjøp (15 analytikere) · kursmål 389,20 USD, +48,0 % fra dagens kurs
-- **Utbytte:** 0,22 USD (ex-dato 7. des), 0,33 % siste tolv måneder. Anslått neste ex-dato 8. mar.
-- **Nyheter:**
-  - [Snowflake (SNOW) Is One of AI’s Clearest Software Winners](https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html) — TipRanks, 0 t siden
-    Snowflake (SNOW) is emerging as one of the clearest software winners, as companies increasingly rely on its platform to manage the data needed to build applications and deploy artificial intelligence (AI) agents.
-    Kilde: <https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html>
-  - [Tesla Sets Up Supercharger Stations Exclusively For Robotaxi; Shares Jump](https://www.investors.com/news/tesla-robotaxi-elon-musk-ai-texas-electric-vehicle-ev-cybercab/?src=A00220&yptr=yahoo) — Investor's Business Daily, 0 t siden
-    Tesla opened two new Supercharger stations in Austin, Texas reserved for robotaxis. The stock jumped about 4.5% on Monday, brushing off last weeks slump after calling off the SpaceX merger.
-    Kilde: <https://www.investors.com/news/tesla-robotaxi-elon-musk-ai-texas-electric-vehicle-ev-cybercab/?src=A00220&yptr=yahoo>
-  - [Alphabet may have the upper hand in AI agents despite early Gemini setback: Jefferies](https://finance.yahoo.com/technology/ai/articles/alphabet-may-upper-hand-ai-202900636.html) — Proactive, 1 t siden
-    Alphabet Inc (NASDAQ:GOOG) has an edge over Meta Platforms Inc (NASDAQ:META, XETRA:FB2A, SIX:FB) in the longer-term race to commercialize AI agents, despite Google’s Gemini Agent lagging Meta’s Muse in early tests, according to Jefferies. Muse took about a minute to build a playlist compared...
-    Kilde: <https://finance.yahoo.com/technology/ai/articles/alphabet-may-upper-hand-ai-202900636.html>
-  - [Musk: Owning a Car Will Be “a Choice.” JPMorgan’s $319 Billion Robotaxi Case Needs Tesla to Own the Cars](https://finance.yahoo.com/markets/stocks/articles/musk-owning-car-choice-jpmorgan-193617379.html) — TIKR, 1 t siden
-    Key TakeawaysElon Musk said today that owning a car “will be a choice,” because robotaxi rides will cost much less most of the time. JPMorgan’s model puts $314 billion of Tesla’s $319 billion of 2035 robotaxi revenue on 14.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/musk-owning-car-choice-jpmorgan-193617379.html>
-
-### SOFI — SoFi Technologies
-
-- **Analytikere:** Kjøp (22 analytikere) · kursmål 20,47 USD, +64,4 % fra dagens kurs
-- **Nyheter:**
-  - [IREN Has a $20.3 Billion Backlog. Could Its Stock Have More Room to Run?](https://finance.yahoo.com/markets/stocks/articles/iren-20-3-billion-backlog-171703614.html) — 24/7 Wall St., 4 t siden
-    IREN's shares have cratered this year while its contracted revenue pipeline has swelled to record size. That split between price and fundamentals raises a pointed question about which signal the market is getting wrong, and what analysts see ahead.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/iren-20-3-billion-backlog-171703614.html>
-  - [Is SoFi Stock a Buy, Sell, or Hold at Less Than Half Its Record High?](https://finance.yahoo.com/markets/stocks/articles/sofi-stock-buy-sell-hold-162002935.html) — Motley Fool, 5 t siden
-    This fintech company has been growing rapidly, and it appears undervalued.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/sofi-stock-buy-sell-hold-162002935.html>
-  - [Wall Street Still Prices SoFi Like a Risky Lender Missing a $3.8 Billion Fee Engine Growing 158%](https://finance.yahoo.com/markets/stocks/articles/wall-street-still-prices-sofi-154517694.html) — 24/7 Wall St., 5 t siden
-    SoFi's stock has dropped by half this year, yet one investor buys more after every earnings report. A hidden part of the business, plus one credit risk he refuses to ignore, explains why he won't stop.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/wall-street-still-prices-sofi-154517694.html>
-  - [MSTY vs MSTU: 2 Ways to Play Strategy, 2 Different Ways to Lose](https://finance.yahoo.com/markets/options/articles/msty-vs-mstu-2-ways-153240830.html) — 24/7 Wall St., 6 t siden
-    Strategy's slide is testing two funds built on the same stock, one that pays weekly and one that doubles every move. Each hides a flaw that hits hardest for anyone near retirement. Which trap is worse?
-    Kilde: <https://finance.yahoo.com/markets/options/articles/msty-vs-mstu-2-ways-153240830.html>
-
-### MP — MP Materials
-
-- **Analytikere:** Sterkt kjøp (16 analytikere) · kursmål 62,94 USD, +85,1 % fra dagens kurs
-- **Nyheter:**
-  - [Surprised By MP Materials' Slide? What Investors Overlooked](https://finance.yahoo.com/markets/stocks/articles/surprised-mp-materials-slide-investors-171010789.html) — Simply Wall St., 4 t siden
-    If you had been weighing MP Materials against flashier rare earth stories in late 2025 and decided to sit it out, the outcome might feel uncomfortably clear now. Holding MP Materials over the past year would have meant a 37.8% loss, including dividends.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/surprised-mp-materials-slide-investors-171010789.html>
-  - [USA Rare Earth Sinks 14% on $300 Million Raise: CFO Says 2027 Plan “Now Fully Funded”](https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-sinks-14-153041360.html) — TIKR, 6 t siden
-    Key TakeawaysUSA Rare Earth fell 14% after selling about 55. 4 million new shares at $5.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-sinks-14-153041360.html>
-  - [USA Rare Earth Sinks 11% After Pricing a $300 Million Stock Sale Below Its Last Close to Fund a $650 Million 2027 Build-Out](https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-sinks-11-144802032.html) — 24/7 Wall St., 6 t siden
-    USA Rare Earth just raised a fortune to bankroll its heavy rare earth push, yet investors are heading for the exits. Why did peers barely flinch, and what could still force the company back to the market for more cash?
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-sinks-11-144802032.html>
-  - [Lawmakers Target Trump’s Equity Stakes. USA Rare Earth Has $1.6 Billion Riding on One](https://finance.yahoo.com/markets/stocks/articles/lawmakers-target-trump-equity-stakes-170536318.html) — TIKR, 28 t siden
-    Key TakeawaysBoth versions of this year’s defense bill would stop the Pentagon’s new Economic Defense Coordination Unit from taking equity stakes until the Pentagon reports to Congress on its existing investments.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/lawmakers-target-trump-equity-stakes-170536318.html>
-
-### JPM — JPMorgan Chase
-
-- **Analytikere:** Kjøp (24 analytikere) · kursmål 372,92 USD, +26,8 % fra dagens kurs
-- **Utbytte:** 1,65 USD (ex-dato 6. okt), 2,09 % siste tolv måneder. Anslått neste ex-dato 5. jan.
-- **Nyheter:**
-  - [JPMorgan Chase (JPM) Issues Fresh Bonds, Is The Stock Still 18% Undervalued?](https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-issues-fresh-181243784.html) — Simply Wall St., 3 t siden
-    JPMorgan Chase (JPM) has been busy in the bond market, rolling out a series of fixed income offerings and a fresh 6.00% note due December 21, 2035. These moves sharpen the focus on its funding mix. Recent trading tells a different story to the busy funding calendar.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-issues-fresh-181243784.html>
-  - [Alphabet Stocks Rise 1.53% After JPMorgan Names It a Top 2027 Internet Pick](https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-1-53-175044613.html) — GuruFocus.com, 3 t siden
-    The bank forecasts 31% revenue growth at Alphabet next year while warning that six hyperscalers will spend $1.7 trillion on capital projects.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-1-53-175044613.html>
-  - [Micron Rises 3% as JPMorgan Sees $1.5 Trillion Memory Cash Windfall](https://finance.yahoo.com/markets/stocks/articles/micron-rises-3-jpmorgan-sees-170520005.html) — TIKR, 4 t siden
-    Key TakeawaysMicron stock jumped 3% today after JPMorgan reportedly projected $1. 5 trillion of free cash flow for five big memory makers over 2027 and 2028.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/micron-rises-3-jpmorgan-sees-170520005.html>
-  - [Don’t Own Nvidia? Your Retirement Account Might](https://finance.yahoo.com/markets/stocks/articles/don-t-own-nvidia-retirement-170041585.html) — MoneyLion, 4 t siden
-    The artificial intelligence Americans fear could cost them their jobs may help pay for their retirement.
-    Kilde: <https://finance.yahoo.com/markets/stocks/articles/don-t-own-nvidia-retirement-170041585.html>
+  - [Five Resilient Dow Jones Stocks Flash A Warning As Nvidia Hits New Low](https://www.investors.com/news/5-dow-jones-stocks-flash-warning-as-nvidia-hits-new-low/?src=A00220&yptr=yahoo) — Investor's Business Daily, 3 t siden
+    Even the resilient Dow stocks are starting to slip. The Dow Jones Industrial Average has reentered a correction, hitting an eight-month low. Take note.
+    Kilde: <https://www.investors.com/news/5-dow-jones-stocks-flash-warning-as-nvidia-hits-new-low/?src=A00220&yptr=yahoo>
+  - [A Retired Couple Wants Income That Keeps Up With Prices. Here’s What $500,000 Split Between TIPS and Dividend Stocks Pays a Month](https://finance.yahoo.com/markets/stocks/articles/retired-couple-wants-income-keeps-200516713.html) — 24/7 Wall St., 4 t siden
+    Inflation-protected bonds sound like the perfect shield for retirement income, but their monthly checks can swing and shrink when prices cool. Pair them with four dividend payers, and each piece comes with its own catch.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/retired-couple-wants-income-keeps-200516713.html>
+  - [One in every 11 Coke cans goes back to Berkshire. Today, Coke cut it a $212 million check—a week after appointing Warren Buffett’s son to its board](https://finance.yahoo.com/markets/stocks/articles/one-every-11-coke-cans-194559157.html) — Fortune, 4 t siden
+    Berkshire collected 53 cents on each of its 400 million Coke shares, a payout that adds up to $848 million this year.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/one-every-11-coke-cans-194559157.html>
+  - [A 69-Year-Old Will Put $400,000 Into the Companies Behind Toothpaste, Cereal and Paper Towels. Here’s the Monthly Paycheck They Pay](https://finance.yahoo.com/markets/stocks/articles/69-old-put-400-000-183839124.html) — 24/7 Wall St., 6 t siden
+    One retiree noticed her pantry was full of dividend payers, so she wants to put $400,000 behind five of them. One stock writes the biggest check, but its payout looks stretched, and another is carrying fresh debt from a blockbuster deal.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/69-old-put-400-000-183839124.html>
 
 ### META — Meta Platforms
 
-- **Analytikere:** Sterkt kjøp (59 analytikere) · kursmål 842,92 USD, +27,9 % fra dagens kurs
-- **Utbytte:** 0,53 USD (ex-dato 21. sep), 0,32 % siste tolv måneder. Anslått neste ex-dato 21. des.
+- **Analytikere:** Sterkt kjøp (59 analytikere) · kursmål 842,92 USD, +28,2 % fra dagens kurs
+- **Utbytte:** 0,53 USD (ex-dato 14. des), 0,32 % siste tolv måneder. Anslått neste ex-dato 15. mar.
 - **Nyheter:**
-  - [U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow](https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?siteid=yhoof2&yptr=yahoo) — The Wall Street Journal, 0 t siden
-    U.S. stocks ended broadly lower on continued worries over the AI trade and the hawkish shift by monetary policy officials.
-    Kilde: <https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?siteid=yhoof2&yptr=yahoo>
-  - [Meta’s AI rivals get access to WhatsApp](https://finance.yahoo.com/news/meta-ai-rivals-access-whatsapp-203941392.html) — The Telegraph, 0 t siden
-    Meta will be forced to allow rival artificial intelligence (AI) agents to operate on WhatsApp after the competition watchdog raised fears it could wield too much power in the nascent market.
-    Kilde: <https://finance.yahoo.com/news/meta-ai-rivals-access-whatsapp-203941392.html>
-  - [Alphabet may have the upper hand in AI agents despite early Gemini setback: Jefferies](https://finance.yahoo.com/technology/ai/articles/alphabet-may-upper-hand-ai-202900636.html) — Proactive, 1 t siden
-    Alphabet Inc (NASDAQ:GOOG) has an edge over Meta Platforms Inc (NASDAQ:META, XETRA:FB2A, SIX:FB) in the longer-term race to commercialize AI agents, despite Google’s Gemini Agent lagging Meta’s Muse in early tests, according to Jefferies. Muse took about a minute to build a playlist compared...
-    Kilde: <https://finance.yahoo.com/technology/ai/articles/alphabet-may-upper-hand-ai-202900636.html>
-  - [December outages: From Principal Financial to Meta, a running list as AI hacking fears grow](https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html) — Yahoo Finance, 2 t siden
-    There have been a handful of high-profile outages and cybersecurity incidents in the first half of December.
-    Kilde: <https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html>
+  - [Stocks fall with energy shares, US Treasury yields dip](https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html) — Reuters, 0 t siden
+    By Caroline Valetkevitch and Johann M Cherian Dec 15 (Reuters) - Major stock indexes fell on Tuesday as energy shares dropped with oil prices, while US Treasury yields dipped as the selloff in stocks
+    Kilde: <https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html>
+  - [Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?](https://finance.yahoo.com/markets/stocks/articles/amazon-meta-netflix-mark-mahaney-225056659.html) — TIKR, 1 t siden
+    Key TakeawaysEvercore ISI’s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he’s seen since 2023. Alphabet didn’t make his list, even though the stock trades at 19x forward earnings.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/amazon-meta-netflix-mark-mahaney-225056659.html>
+  - [Democratic Senators Introduce Bill To Tax AI Data Centers On Power Usage](https://finance.yahoo.com/economy/policy/articles/democratic-senators-introduce-bill-tax-215928147.html) — Stocktwits, 2 t siden
+    Democratic Senators Elizabeth Warren and Lisa Blunt Rochester on Tuesday introduced a tiered electricity tax on large artificial intelligence data centers.
+    Kilde: <https://finance.yahoo.com/economy/policy/articles/democratic-senators-introduce-bill-tax-215928147.html>
+  - [Is Oracle proving that the AI buildout is still alive? 'Pieces are coming together'](https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html) — Yahoo Finance Video, 2 t siden
+    Oracle stock (ORCL) climbed higher in Tuesday's regular trading hours after topping fiscal second quarter revenue estimates, driven by cloud computing demand. Citizens head of technology equity research Pat Walravens sits down with Deirdre Bosa to discuss whether this proves that demand for AI infrastructure is…
+    Kilde: <https://finance.yahoo.com/video/is-oracle-proving-that-the-ai-buildout-is-still-alive-pieces-are-coming-together-214723842.html>
+
+### MP — MP Materials
+
+- **Analytikere:** Sterkt kjøp (16 analytikere) · kursmål 62,94 USD, +89,7 % fra dagens kurs
+- **Nyheter:**
+  - [MP Materials' Sales Nearly Tripled. Why Is the Stock Still Down 65% From Its High?](https://finance.yahoo.com/markets/stocks/articles/mp-materials-sales-nearly-tripled-195001845.html) — Motley Fool, 4 t siden
+    MP Materials is seeing incredibly strong top-line growth, but the stock has fallen sharply from its all-time high as it invests heavily in its business.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/mp-materials-sales-nearly-tripled-195001845.html>
+  - [Could MP Materials Actually Climb 96%? Or Is D.A. Davidson Totally Wrong?](https://finance.yahoo.com/markets/stocks/articles/could-mp-materials-actually-climb-192342604.html) — TIKR, 5 t siden
+    Key TakeawaysD. A. Davidson repeated its Buy rating and $65 price target on MP Materials on Dec.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/could-mp-materials-actually-climb-192342604.html>
+  - [3 Rare Earth Stocks for 2027 as Supply Security Stays in Sharp Focus](https://finance.yahoo.com/markets/commodities/articles/3-rare-earth-stocks-2027-151900868.html) — Zacks, 9 t siden
+    Three rare earth stocks are advancing mining, refining, magnet production and recycling as supply security takes priority.
+    Kilde: <https://finance.yahoo.com/markets/commodities/articles/3-rare-earth-stocks-2027-151900868.html>
+  - [USA Rare Earth Sinks 19% in a Week to a 52-Week Low on a $300 Million Raise. Time to Buy?](https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-sinks-19-120900899.html) — TIKR, 12 t siden
+    Key TakeawaysUSA Rare Earth fell 19% in the past week to a 52-week low, most of it after a $300 million stock sale. Management says about $1.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-sinks-19-120900899.html>
+
+### SOFI — SoFi Technologies
+
+- **Analytikere:** Kjøp (22 analytikere) · kursmål 20,47 USD, +70,0 % fra dagens kurs
+- **Nyheter:**
+  - [Bitcoin Price Prediction: How High Can BTC Go in 2027?](https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-high-btc-002322067.html) — 24/7 Wall St., 0 t siden
+    Bitcoin has lost nearly half its value this year, a quantum warning has rattled holders, and forecasters cannot agree on what comes next. Three scenarios reveal which path 2027 is most likely to take.
+    Kilde: <https://finance.yahoo.com/markets/crypto/articles/bitcoin-price-prediction-high-btc-002322067.html>
+  - [Prediction: What Could $10,000 in XRP Be Worth by 2030?](https://finance.yahoo.com/markets/crypto/articles/prediction-could-10-000-xrp-000743694.html) — 24/7 Wall St., 0 t siden
+    XRP has lost more than half its value this year, and $10,000 now buys a mountain of coins. Three scenarios, shaped by ETF outflows and Ripple's escrow releases, show whether that pile could shrink or multiply by 2030.
+    Kilde: <https://finance.yahoo.com/markets/crypto/articles/prediction-could-10-000-xrp-000743694.html>
+  - [Does XRP Have a Real Use Case? ChatGPT Responds to the Fed’s Neel Kashkari](https://finance.yahoo.com/markets/crypto/articles/does-xrp-real-case-chatgpt-225934625.html) — 24/7 Wall St., 1 t siden
+    A Fed president dismissed crypto's answers as "word salad" and challenged advocates to move grocery money to the Philippines. We asked ChatGPT to run the test on XRP, and the findings split between what works and what the price demands.
+    Kilde: <https://finance.yahoo.com/markets/crypto/articles/does-xrp-real-case-chatgpt-225934625.html>
+  - [SoFi Technologies, Inc. (SOFI) Falls More Steeply Than Broader Market: What Investors Need to Know](https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-falls-214505753.html) — Zacks, 2 t siden
+    In the latest trading session, SoFi Technologies, Inc. (SOFI) closed at $12.04, marking a -3.29% move from the previous day.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-inc-sofi-falls-214505753.html>
+
+### JPM — JPMorgan Chase
+
+- **Analytikere:** Kjøp (24 analytikere) · kursmål 372,92 USD, +28,4 % fra dagens kurs
+- **Utbytte:** 1,65 USD (ex-dato 6. okt), 2,12 % siste tolv måneder. Anslått neste ex-dato 5. jan.
+- **Nyheter:**
+  - [24% Microsoft Stock Crash Sparks a 2027 Bull Case as JPMorgan Sees AI Fears Overdone](https://finance.yahoo.com/markets/stocks/articles/24-microsoft-stock-crash-sparks-223000477.html) — BeInCrypto, 2 t siden
+    JPMorgan added Microsoft stock to its focus list after a 24% drop, saying OpenAI fears hitting Azure are overdone.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/24-microsoft-stock-crash-sparks-223000477.html>
+  - [Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today](https://finance.yahoo.com/markets/stocks/articles/dow-dives-786-points-american-211357949.html) — Kiplinger, 3 t siden
+    Financial stocks kept pressure on the broader market today, while Oracle gave the tech sector something to cheer about.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/dow-dives-786-points-american-211357949.html>
+  - [Ex-JPMorgan Advisor Claims Firm Retaliated After Harassment Complaint](https://finance.yahoo.com/small-business/articles/ex-jpmorgan-advisor-claims-firm-200821741.html) — Wealth Management, 4 t siden
+    Olga Sulla filed a lawsuit in federal court in New York against her former firm, alleging she was suspended and then fired after flagging gender bias.
+    Kilde: <https://finance.yahoo.com/small-business/articles/ex-jpmorgan-advisor-claims-firm-200821741.html>
+  - [JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List](https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sets-wall-street-lowest-191329871.html) — Stocktwits, 5 t siden
+    JPMorgan lowered its 2027 earnings-per-share estimate for S&P 500 companies from $430 to $415 a share, according to a Bloomberg report.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sets-wall-street-lowest-191329871.html>
+
+### GOOG — Alphabet
+
+- **Analytikere:** Sterkt kjøp (15 analytikere) · kursmål 389,20 USD, +50,3 % fra dagens kurs
+- **Utbytte:** 0,22 USD (ex-dato 7. des), 0,34 % siste tolv måneder. Anslått neste ex-dato 8. mar.
+- **Nyheter:**
+  - [Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off](https://finance.yahoo.com/markets/stocks/articles/buy-alphabet-micron-5-stocks-003154421.html) — TheStreet, 0 t siden
+    Mark Gibbens, CIO of Gibbens Capital Management, sees opportunity in beaten-down AI stocks, though his choices carry different risks.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/buy-alphabet-micron-5-stocks-003154421.html>
+  - [What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?](https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html) — Simply Wall St., 0 t siden
+    Alphabet (NasdaqGS:GOOGL) is expanding Google Cloud AI access through fresh partnerships with Oracle, Arrow Electronics, and Pax8. Oracle is working with Google Cloud to support scaling of Gemini AI models on Oracle infrastructure for joint enterprise clients.
+    Kilde: <https://finance.yahoo.com/technology/ai/articles/alphabet-googl-signaling-ai-infrastructure-001632398.html>
+  - [Stocks fall with energy shares, US Treasury yields dip](https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html) — Reuters, 0 t siden
+    By Caroline Valetkevitch and Johann M Cherian Dec 15 (Reuters) - Major stock indexes fell on Tuesday as energy shares dropped with oil prices, while US Treasury yields dipped as the selloff in stocks
+    Kilde: <https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html>
+  - [Amazon, Meta and Netflix Are Mark Mahaney’s “Top Three Picks in Large Cap.” Time to Buy?](https://finance.yahoo.com/markets/stocks/articles/amazon-meta-netflix-mark-mahaney-225056659.html) — TIKR, 1 t siden
+    Key TakeawaysEvercore ISI’s Mark Mahaney named Amazon, Meta and Netflix his top three large-cap picks for 2027, calling the setup the most attractive he’s seen since 2023. Alphabet didn’t make his list, even though the stock trades at 19x forward earnings.
+    Kilde: <https://finance.yahoo.com/markets/stocks/articles/amazon-meta-netflix-mark-mahaney-225056659.html>
 
 ## Kalender
 
-Neste 14 dager:
-
-- **21. des** — META anslått ex-dato for utbytte
+Ingen kjente hendelser i porteføljen de neste 14 dagene.
 
 ## Forbehold
 

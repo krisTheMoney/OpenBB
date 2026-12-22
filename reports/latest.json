@@ -1,160 +1,160 @@
 {
-  "generated_at": "2026-12-21T12:19:05.405363+00:00",
-  "trading_day": "2026-12-21",
+  "generated_at": "2026-12-22T12:03:33.765581+00:00",
+  "trading_day": "2026-12-22",
   "currency": "NOK",
   "portfolio": {
-    "total_value_nok": 116369.21,
+    "total_value_nok": 116678.34,
     "cash_nok": 2498.96,
-    "day_change_nok": 1709.11,
-    "day_change_pct": 1.4906,
-    "stock_effect_nok": 2459.79,
-    "fx_effect_nok": -750.68,
-    "unrealized_pl_nok": 4979.13,
-    "unrealized_pl_pct": 4.5726,
+    "day_change_nok": 36.4,
+    "day_change_pct": 0.0312,
+    "stock_effect_nok": 754.49,
+    "fx_effect_nok": -718.08,
+    "unrealized_pl_nok": 5288.26,
+    "unrealized_pl_pct": 4.8565,
     "cost_basis_nok": 108891.12
   },
   "fx": {
-    "usdnok": 9.9494,
-    "usdnok_previous_close": 10.0149,
+    "usdnok": 9.9108,
+    "usdnok_previous_close": 9.9732,
     "usdnok_snapshot": 9.4398,
-    "usdnok_day_change_pct": -0.6549
+    "usdnok_day_change_pct": -0.625
   },
   "positions": [
     {
-      "symbol": "TSLA",
-      "name": "Tesla",
-      "shares": 5.986155,
+      "symbol": "GOOG",
+      "name": "Alphabet",
+      "shares": 5.051537,
       "shares_derived": true,
-      "price_usd": 393.33,
-      "previous_close_usd": 376.03,
-      "day_change_pct": 4.6007,
-      "market_value_nok": 23426.09,
-      "day_change_nok": 882.72,
-      "stock_effect_nok": 1037.15,
-      "fx_effect_nok": -154.43,
-      "cost_basis_nok": 16149.16,
-      "unrealized_pl_nok": 7276.93,
-      "unrealized_pl_pct": 45.0607,
-      "weight_pct": 20.1308
-    },
-    {
-      "symbol": "MP",
-      "name": "MP Materials",
-      "shares": 18.251693,
-      "shares_derived": true,
-      "price_usd": 35.11,
-      "previous_close_usd": 33.2,
-      "day_change_pct": 5.753,
-      "market_value_nok": 6375.71,
-      "day_change_nok": 307.1,
-      "stock_effect_nok": 349.13,
-      "fx_effect_nok": -42.03,
-      "cost_basis_nok": 8500.5,
-      "unrealized_pl_nok": -2124.79,
-      "unrealized_pl_pct": -24.996,
-      "weight_pct": 5.4789
-    },
-    {
-      "symbol": "SOFI",
-      "name": "SoFi Technologies",
-      "shares": 36.317695,
-      "shares_derived": true,
-      "price_usd": 13.13,
-      "previous_close_usd": 12.61,
-      "day_change_pct": 4.1237,
-      "market_value_nok": 4744.36,
-      "day_change_nok": 157.86,
-      "stock_effect_nok": 189.13,
-      "fx_effect_nok": -31.28,
-      "cost_basis_nok": 9445.0,
-      "unrealized_pl_nok": -4700.64,
-      "unrealized_pl_pct": -49.7685,
-      "weight_pct": 4.077
+      "price_usd": 285.87,
+      "previous_close_usd": 278.61,
+      "day_change_pct": 2.6058,
+      "market_value_nok": 14312.09,
+      "day_change_nok": 275.75,
+      "stock_effect_nok": 365.76,
+      "fx_effect_nok": -90.01,
+      "cost_basis_nok": 15880.35,
+      "unrealized_pl_nok": -1568.26,
+      "unrealized_pl_pct": -9.8755,
+      "weight_pct": 12.2663
     },
     {
       "symbol": "CEG",
       "name": "Constellation Energy",
       "shares": 3.38934,
       "shares_derived": true,
-      "price_usd": 273.67,
-      "previous_close_usd": 268.03,
-      "day_change_pct": 2.1042,
-      "market_value_nok": 9228.62,
-      "day_change_nok": 130.61,
-      "stock_effect_nok": 191.44,
-      "fx_effect_nok": -60.84,
+      "price_usd": 280.73,
+      "previous_close_usd": 273.67,
+      "day_change_pct": 2.5797,
+      "market_value_nok": 9430.07,
+      "day_change_nok": 179.34,
+      "stock_effect_nok": 238.65,
+      "fx_effect_nok": -59.31,
       "cost_basis_nok": 9917.25,
-      "unrealized_pl_nok": -688.63,
-      "unrealized_pl_pct": -6.9437,
-      "weight_pct": 7.9305
+      "unrealized_pl_nok": -487.18,
+      "unrealized_pl_pct": -4.9125,
+      "weight_pct": 8.0821
     },
     {
       "symbol": "META",
       "name": "Meta Platforms",
       "shares": 2.041543,
       "shares_derived": true,
-      "price_usd": 712.46,
-      "previous_close_usd": 703.8,
-      "day_change_pct": 1.2305,
-      "market_value_nok": 14471.5,
-      "day_change_nok": 81.66,
-      "stock_effect_nok": 177.06,
-      "fx_effect_nok": -95.4,
+      "price_usd": 722.49,
+      "previous_close_usd": 712.46,
+      "day_change_pct": 1.4078,
+      "market_value_nok": 14618.44,
+      "day_change_nok": 112.28,
+      "stock_effect_nok": 204.22,
+      "fx_effect_nok": -91.94,
       "cost_basis_nok": 12278.5,
-      "unrealized_pl_nok": 2193.0,
-      "unrealized_pl_pct": 17.8605,
-      "weight_pct": 12.4359
+      "unrealized_pl_nok": 2339.94,
+      "unrealized_pl_pct": 19.0573,
+      "weight_pct": 12.5288
+    },
+    {
+      "symbol": "MP",
+      "name": "MP Materials",
+      "shares": 18.251693,
+      "shares_derived": true,
+      "price_usd": 35.83,
+      "previous_close_usd": 35.11,
+      "day_change_pct": 2.0507,
+      "market_value_nok": 6481.28,
+      "day_change_nok": 90.3,
+      "stock_effect_nok": 131.06,
+      "fx_effect_nok": -40.76,
+      "cost_basis_nok": 8500.5,
+      "unrealized_pl_nok": -2019.22,
+      "unrealized_pl_pct": -23.7541,
+      "weight_pct": 5.5548
     },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase",
       "shares": 5.901119,
       "shares_derived": true,
-      "price_usd": 304.23,
-      "previous_close_usd": 300.9,
-      "day_change_pct": 1.1067,
-      "market_value_nok": 17862.04,
-      "day_change_nok": 79.05,
-      "stock_effect_nok": 196.8,
-      "fx_effect_nok": -117.75,
+      "price_usd": 305.93,
+      "previous_close_usd": 304.23,
+      "day_change_pct": 0.5588,
+      "market_value_nok": 17892.35,
+      "day_change_nok": -12.48,
+      "stock_effect_nok": 100.05,
+      "fx_effect_nok": -112.53,
       "cost_basis_nok": 17929.91,
-      "unrealized_pl_nok": -67.87,
-      "unrealized_pl_pct": -0.3785,
-      "weight_pct": 15.3495
+      "unrealized_pl_nok": -37.56,
+      "unrealized_pl_pct": -0.2095,
+      "weight_pct": 15.3348
     },
     {
-      "symbol": "GOOG",
-      "name": "Alphabet",
-      "shares": 5.051537,
+      "symbol": "SOFI",
+      "name": "SoFi Technologies",
+      "shares": 36.317695,
       "shares_derived": true,
-      "price_usd": 278.61,
-      "previous_close_usd": 275.29,
-      "day_change_pct": 1.206,
-      "market_value_nok": 14002.8,
-      "day_change_nok": 75.65,
-      "stock_effect_nok": 167.96,
-      "fx_effect_nok": -92.31,
-      "cost_basis_nok": 15880.35,
-      "unrealized_pl_nok": -1877.55,
-      "unrealized_pl_pct": -11.8231,
-      "weight_pct": 12.0331
+      "price_usd": 13.06,
+      "previous_close_usd": 13.13,
+      "day_change_pct": -0.5331,
+      "market_value_nok": 4700.81,
+      "day_change_nok": -54.92,
+      "stock_effect_nok": -25.35,
+      "fx_effect_nok": -29.56,
+      "cost_basis_nok": 9445.0,
+      "unrealized_pl_nok": -4744.19,
+      "unrealized_pl_pct": -50.2297,
+      "weight_pct": 4.0289
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "shares": 5.986155,
+      "shares_derived": true,
+      "price_usd": 391.54,
+      "previous_close_usd": 393.33,
+      "day_change_pct": -0.4551,
+      "market_value_nok": 23229.24,
+      "day_change_nok": -252.96,
+      "stock_effect_nok": -106.86,
+      "fx_effect_nok": -146.09,
+      "cost_basis_nok": 16149.16,
+      "unrealized_pl_nok": 7080.08,
+      "unrealized_pl_pct": 43.8418,
+      "weight_pct": 19.9088
     },
     {
       "symbol": "KO",
       "name": "Coca-Cola",
       "shares": 25.572999,
       "shares_derived": true,
-      "price_usd": 93.38,
-      "previous_close_usd": 92.79,
-      "day_change_pct": 0.6358,
-      "market_value_nok": 23759.12,
-      "day_change_nok": -5.52,
-      "stock_effect_nok": 151.11,
-      "fx_effect_nok": -156.63,
+      "price_usd": 92.78,
+      "previous_close_usd": 93.38,
+      "day_change_pct": -0.6425,
+      "market_value_nok": 23515.1,
+      "day_change_nok": -300.92,
+      "stock_effect_nok": -153.03,
+      "fx_effect_nok": -147.89,
       "cost_basis_nok": 18790.45,
-      "unrealized_pl_nok": 4968.67,
-      "unrealized_pl_pct": 26.4425,
-      "weight_pct": 20.417
+      "unrealized_pl_nok": 4724.65,
+      "unrealized_pl_pct": 25.1439,
+      "weight_pct": 20.1538
     }
   ],
   "unavailable": [],
@@ -163,295 +163,351 @@
       "symbol": "^GSPC",
       "label": "S&P 500",
       "category": "indeks",
-      "last": 7301.3301,
-      "previous_close": 7196.6001,
-      "change": 104.73,
-      "change_pct": 1.4553,
-      "as_of": "2026-12-18"
+      "last": 7349.1602,
+      "previous_close": 7301.3301,
+      "change": 47.8301,
+      "change_pct": 0.6551,
+      "as_of": "2026-12-21"
     },
     {
       "symbol": "^IXIC",
       "label": "Nasdaq Composite",
       "category": "indeks",
-      "last": 24888.1797,
-      "previous_close": 24420.1797,
-      "change": 468.0,
-      "change_pct": 1.9164,
-      "as_of": "2026-12-18"
+      "last": 25017.2793,
+      "previous_close": 24888.1797,
+      "change": 129.0996,
+      "change_pct": 0.5187,
+      "as_of": "2026-12-21"
     },
     {
       "symbol": "^DJI",
       "label": "Dow Jones",
       "category": "indeks",
-      "last": 49574.6289,
-      "previous_close": 48973.7891,
-      "change": 600.8398,
-      "change_pct": 1.2269,
-      "as_of": "2026-12-18"
+      "last": 49799.8281,
+      "previous_close": 49574.6289,
+      "change": 225.1992,
+      "change_pct": 0.4543,
+      "as_of": "2026-12-21"
     },
     {
       "symbol": "^VIX",
       "label": "VIX",
       "category": "indeks",
-      "last": 17.49,
-      "previous_close": 17.39,
-      "change": 0.1,
-      "change_pct": 0.575,
-      "as_of": "2026-12-21"
+      "last": 17.74,
+      "previous_close": 17.0,
+      "change": 0.74,
+      "change_pct": 4.3529,
+      "as_of": "2026-12-22"
     },
     {
       "symbol": "^TNX",
       "label": "USA 10 år",
       "category": "rente",
-      "last": 4.979,
-      "previous_close": 4.971,
-      "change": 0.008,
-      "change_pct": 0.1609,
-      "as_of": "2026-12-18"
+      "last": 5.01,
+      "previous_close": 4.979,
+      "change": 0.031,
+      "change_pct": 0.6226,
+      "as_of": "2026-12-21"
     },
     {
       "symbol": "^FVX",
       "label": "USA 5 år",
       "category": "rente",
-      "last": 4.818,
-      "previous_close": 4.805,
-      "change": 0.013,
-      "change_pct": 0.2706,
-      "as_of": "2026-12-18"
+      "last": 4.854,
+      "previous_close": 4.818,
+      "change": 0.036,
+      "change_pct": 0.7472,
+      "as_of": "2026-12-21"
     },
     {
       "symbol": "USDNOK=X",
       "label": "USDNOK",
       "category": "valuta",
-      "last": 9.9494,
-      "previous_close": 10.0149,
-      "change": -0.0656,
-      "change_pct": -0.6549,
-      "as_of": "2026-12-21"
+      "last": 9.9108,
+      "previous_close": 9.9732,
+      "change": -0.0623,
+      "change_pct": -0.625,
+      "as_of": "2026-12-22"
     },
     {
       "symbol": "EURNOK=X",
       "label": "EURNOK",
       "category": "valuta",
-      "last": 10.748,
-      "previous_close": 10.8247,
-      "change": -0.0767,
-      "change_pct": -0.7086,
-      "as_of": "2026-12-18"
+      "last": 10.6082,
+      "previous_close": 10.6522,
+      "change": -0.044,
+      "change_pct": -0.4127,
+      "as_of": "2026-12-22"
     },
     {
       "symbol": "BZ=F",
       "label": "Brent-olje",
       "category": "råvare",
-      "last": 87.96,
-      "previous_close": 90.02,
-      "change": -2.06,
-      "change_pct": -2.2884,
-      "as_of": "2026-12-21"
+      "last": 89.71,
+      "previous_close": 90.61,
+      "change": -0.9,
+      "change_pct": -0.9933,
+      "as_of": "2026-12-22"
     },
     {
       "symbol": "GC=F",
       "label": "Gull",
       "category": "råvare",
-      "last": 3657.0,
-      "previous_close": 3677.8999,
-      "change": -20.8999,
-      "change_pct": -0.5683,
-      "as_of": "2026-12-21"
+      "last": 3603.8,
+      "previous_close": 3635.8999,
+      "change": -32.0999,
+      "change_pct": -0.8829,
+      "as_of": "2026-12-22"
     }
   ],
   "news": [
     {
-      "symbol": "CEG",
-      "title": "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
-      "url": "https://finance.yahoo.com/energy/articles/constellation-242-vistra-129-power-173502079.html",
-      "source": "Motley Fool",
-      "summary": "Constellation and Vistra could both gain as AI lifts electricity demand, but their different strategies may lead to different outcomes for investors.",
-      "published": "2026-12-20T17:35:02+00:00"
-    },
-    {
-      "symbol": "CEG",
-      "title": "Constellation Energy Is Up 21% in a Week While Vistra Is Only Up 11%: Which Is the Better Buy?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-21-week-while-115157479.html",
+      "symbol": "META",
+      "title": "“Nobody Really Is Buying” Vision Pro, per Mark Gurman. Apple’s Wearables Line Needs Its Next Hit From Glasses",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nobody-really-buying-vision-pro-110621703.html",
       "source": "TIKR",
-      "summary": "Key TakeawaysVistra gained 11% in the past week as AI power stocks rallied, about half Constellation Energy’s gain, with no company news behind it. Vistra trades near its 5-year average multiple, far below Constellation’s and above Texas rival NRG Energy’s.",
-      "published": "2026-12-20T11:51:57+00:00"
-    },
-    {
-      "symbol": "SOFI",
-      "title": "Why Wait for a Market Crash? 3 Top Stocks Trading at Bargain Prices to Buy Now.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-wait-market-crash-3-122002654.html",
-      "source": "Motley Fool",
-      "summary": "These are excellent companies with broad opportunities that are down due to short-term factors.",
-      "published": "2026-12-20T12:20:02+00:00"
-    },
-    {
-      "symbol": "SOFI",
-      "title": "Prediction: Here's Where SoFi Stock Will Be in 2031 if It Hits Management's Targets",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-heres-where-sofi-stock-075001398.html",
-      "source": "Motley Fool",
-      "summary": "This fintech enterprise's raised guidance suggests the business is holding up in the current rate environment.",
-      "published": "2026-12-20T07:50:01+00:00"
-    },
-    {
-      "symbol": "KO",
-      "title": "Coca-Cola Stock Has Ended Its Longest Losing Streak in More Than 3 Years. History Says What It Usually Does Next.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-stock-ended-longest-000702686.html",
-      "source": "Motley Fool",
-      "summary": "The beverage giant's 33 earlier streaks of this length or longer were mostly followed by the same result a year later.",
-      "published": "2026-12-21T00:07:02+00:00"
-    },
-    {
-      "symbol": "KO",
-      "title": "3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/3-us-defensive-stocks-investors-200556794.html",
-      "source": "Simply Wall St.",
-      "summary": "Rising interest rates, stickier inflation and a live geopolitical shock around oil prices have pushed many investors to rethink how exposed their portfolios are to another rough patch for markets. Some are hunting for companies that might hold up better if growth stocks come under pressure again.",
-      "published": "2026-12-20T20:05:56+00:00"
-    },
-    {
-      "symbol": "KO",
-      "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/market-crash-coming-2027-5-172001584.html",
-      "source": "Motley Fool",
-      "summary": "They're all top companies, but they're expensive.",
-      "published": "2026-12-20T17:20:01+00:00"
-    },
-    {
-      "symbol": "KO",
-      "title": "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It.",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nike-removed-dow-2027-133501688.html",
-      "source": "Motley Fool",
-      "summary": "Nike makes up just 0.4% of the Dow, and its turnaround could take years to pay off.",
-      "published": "2026-12-20T13:35:01+00:00"
-    },
-    {
-      "symbol": "GOOG",
-      "title": "AI is exposing errors in human scientific papers",
-      "url": "https://finance.yahoo.com/video/ai-exposing-errors-human-scientific-120000491.html",
-      "source": "Yahoo Finance Video",
-      "summary": "AI is catching faked images, made-up data and errors in thousands of published science papers, often for under $100. Host Ejaaz Ahamadeen breaks down the biggest finds, why the mistakes went unnoticed for so long, and Anthropic's Claude Conjectures: more than 200 new biology claims plus a $100 million fund to test…",
-      "published": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "symbol": "GOOG",
-      "title": "Google Loses Another Veteran AI Researcher as Safety Questions Intensify",
-      "url": "https://finance.yahoo.com/technology/ai/articles/google-loses-another-veteran-ai-114904514.html",
-      "source": "GuruFocus.com",
-      "summary": "Google's AI Safety Concerns Deepen as Two Researchers Leave in One Month",
-      "published": "2026-12-21T11:49:04+00:00"
-    },
-    {
-      "symbol": "GOOG",
-      "title": "Hyperscaler CapEx Growth Could Slow More Than Consensus Expects, Says Saxo — Flags Deteriorating Free Cash Flow",
-      "url": "https://finance.yahoo.com/technology/articles/hyperscaler-capex-growth-could-slow-111409086.html",
-      "source": "Stocktwits",
-      "summary": "The era of spending to secure AI leadership could increasingly give way to an era of spending to generate returns, wrote Saxo Chief Investment Strategist Charu Chanana.",
-      "published": "2026-12-21T11:14:09+00:00"
-    },
-    {
-      "symbol": "GOOG",
-      "title": "Early Netflix Investor Believes This $9 Healthcare Stock Could 10X",
-      "url": "https://finance.yahoo.com/video/early-netflix-investor-believes-9-100033476.html",
-      "source": "24/7 Wall St.",
-      "summary": "Can Viemed Healthcare (VMD) - a Nasdaq-listed home respiratory care company trading around $9 a share - actually turn from a 10x idea into a 100-bagger? During a recent discussion with 24/7 Analyst Eric Bleeker, one veteran investor shared why he believes that very well could be the case.",
-      "published": "2026-12-21T10:00:33+00:00"
+      "summary": "Key TakeawaysBloomberg’s Mark Gurman says hardly anyone is buying Apple’s Vision Pro, and he thinks Apple decided months ago to stop making the latest model. The headset barely touches Wall Street’s estimates.",
+      "published": "2026-12-22T11:06:21+00:00"
     },
     {
       "symbol": "META",
-      "title": "Are You Overpaying For AppLovin Stock Versus Its Rivals?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/overpaying-applovin-stock-versus-rivals-114011447.html",
+      "title": "Goldman Sees AI Capex Growth “Peak and Then Decelerate” in 2027. That’s a Bigger Problem for Nvidia Than for the Economy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/goldman-sees-ai-capex-growth-105035298.html",
+      "source": "TIKR",
+      "summary": "Key TakeawaysGoldman Sachs expects AI capex growth to stay positive in 2027 but to peak and then slow, which it says may be harder on markets than on the economy. Nvidia’s stock trades on how fast AI spending grows, so a slower rate can hurt it even while Microsoft, Alphabet, Amazon and Meta keep spending more.",
+      "published": "2026-12-22T10:50:35+00:00"
+    },
+    {
+      "symbol": "META",
+      "title": "1 \"Magnificent Seven\" Stock to Buy Confidently in 2027, and 2 to Avoid",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/1-magnificent-seven-stock-buy-102101414.html",
+      "source": "Motley Fool",
+      "summary": "Among Apple, Alphabet, Nvidia, Microsoft, Amazon, Meta Platforms, and Tesla, there’s one seemingly surefire winner in 2027 and two historically expensive brand-name stocks.",
+      "published": "2026-12-22T10:21:01+00:00"
+    },
+    {
+      "symbol": "META",
+      "title": "Market Chatter: Meta Platforms Faces India Scrutiny Over Decision to Bar Rival AI Agents From WhatsApp",
+      "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-platforms-faces-101855340.html",
+      "source": "MT Newswires",
+      "summary": "Meta Platforms Inc. (META) is facing fresh antitrust scrutiny by Indian regulators over its blocking",
+      "published": "2026-12-22T10:18:55+00:00"
+    },
+    {
+      "symbol": "GOOG",
+      "title": "Goldman Sachs Expects Big Tech to Sell $440 Billion of Bonds in 2027. Here's What Investors Should Do Now",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-expects-big-tech-113919189.html",
+      "source": "Motley Fool",
+      "summary": "The biggest AI spenders are leaning harder on the debt market. Here's why that changes what investors should watch.",
+      "published": "2026-12-22T11:39:19+00:00"
+    },
+    {
+      "symbol": "GOOG",
+      "title": "Market Chatter: Spotify, Google, TikTok Under Investigation in Italy Over Unpaid VAT",
+      "url": "https://finance.yahoo.com/media-advertising/articles/market-chatter-spotify-google-tiktok-111614648.html",
+      "source": "MT Newswires",
+      "summary": "Spotify Technology (SPOT), Alphabet's (GOOGL, GOOG) Google, and TikTok are facing investigation in I",
+      "published": "2026-12-22T11:16:14+00:00"
+    },
+    {
+      "symbol": "GOOG",
+      "title": "Analysis-Chastened by the US midterms, data center industry tries to win over wary Americans",
+      "url": "https://finance.yahoo.com/technology/articles/analysis-chastened-us-midterms-data-111358694.html",
+      "source": "Reuters",
+      "summary": "By Laila Kearney NEW YORK, Dec 22 (Reuters) - The US midterm elections signaled political trouble for the data center industry, with voters backing dozens of local ballot measures to crack down on the",
+      "published": "2026-12-22T11:13:58+00:00"
+    },
+    {
+      "symbol": "GOOG",
+      "title": "Anthropic Fell 4.2% On Index Debut. SpaceX Lost 22%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-fell-4-2-index-111017936.html",
       "source": "Trefis",
-      "summary": "AppLovin is the most expensive stock on earnings in a group of four with Trade Desk, Magnite and Meta Platforms. It also grows faster and turns more of its sales into operating profit than any of them. So does that lead in the business justify paying the group's highest price.",
-      "published": "2026-12-21T11:40:11+00:00"
-    },
-    {
-      "symbol": "META",
-      "title": "Hyperscaler CapEx Growth Could Slow More Than Consensus Expects, Says Saxo — Flags Deteriorating Free Cash Flow",
-      "url": "https://finance.yahoo.com/technology/articles/hyperscaler-capex-growth-could-slow-111409086.html",
-      "source": "Stocktwits",
-      "summary": "The era of spending to secure AI leadership could increasingly give way to an era of spending to generate returns, wrote Saxo Chief Investment Strategist Charu Chanana.",
-      "published": "2026-12-21T11:14:09+00:00"
-    },
-    {
-      "symbol": "META",
-      "title": "Meta’s Bonds Trade Like They’re “Two or Three Notches Lower,” per Marathon’s CEO. Its Capex Bill Is Why",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/meta-bonds-trade-two-three-110619312.html",
-      "source": "TIKR",
-      "summary": "Key TakeawaysAsked about Meta and Nvidia, Bruce Richards, who heads CVC Marathon, said AA names trade as though they’re two or three notches lower in credit. He ties it to heavy borrowing for the AI build, and Meta’s total debt, leases included, more than doubled in a year to $115 billion.",
-      "published": "2026-12-21T11:06:19+00:00"
-    },
-    {
-      "symbol": "META",
-      "title": "Stop buying crap: Stacy London's new rules of smart shopping",
-      "url": "https://finance.yahoo.com/video/stop-buying-crap-stacy-londons-110000419.html",
-      "source": "Yahoo Finance Video",
-      "summary": "Stacy London made her name telling America what not to wear, now she's telling you what not to buy. The stylist and entrepreneur sits down with Yahoo Finance Executive Editor Brian Sozzi to unload on why luxury quality is slipping while prices climb, why she'd rather put a down payment on a house than carry a $40,000…",
-      "published": "2026-12-21T11:00:00+00:00"
-    },
-    {
-      "symbol": "TSLA",
-      "title": "Elon Musk spent an entire lunch telling Charlie Munger why BYD would fail. That same day, Munger doubled his bet",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-spent-entire-lunch-120000774.html",
-      "source": "Moneywise",
-      "summary": "While Munger's big bet proved to be successful, copying his play could be a risky move for your portfolio.",
-      "published": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "symbol": "TSLA",
-      "title": "Why Did Rivian Stock Jump?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-rivian-stock-jump-112013796.html",
-      "source": "Trefis",
-      "summary": "Rivian Automotive stock rose 6.3% on Friday, December 18. The S&P 500 gained 1.5% the same day. The earnings calendar and the announcements of changes to S&P indexes showed nothing for Rivian from December 15 to December 18, and the company filed nothing with the SEC on December 17 or 18.",
-      "published": "2026-12-21T11:20:13+00:00"
-    },
-    {
-      "symbol": "TSLA",
-      "title": "Ride-Hailing Goes “From 1% of Rides to 30%” in 10 to 15 Years, per Jason Calacanis. That’s Great News for Uber",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/ride-hailing-goes-1-rides-110624108.html",
-      "source": "TIKR",
-      "summary": "Key TakeawaysJason Calacanis forecasts that self-driving cars will take ride-hailing from 1% of rides to 30% within 10 to 15 years, with Tesla first and Uber second. A market 30x larger could leave Uber with a bigger rides business even if it lost most of its share to Tesla.",
-      "published": "2026-12-21T11:06:24+00:00"
-    },
-    {
-      "symbol": "TSLA",
-      "title": "‘Bull Markets Die From Too Much Supply,’ Jim Cramer Warned. Anthropic Joins the Nasdaq-100 Today With About 1 Billion More Shares Free to Sell by Feb. 2",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/bull-markets-die-too-much-104300830.html",
-      "source": "24/7 Wall St.",
-      "summary": "Anthropic joins the Nasdaq-100 today after a record close. The index funds' $19 billion of buying is done, and up to 1 billion more shares unlock by Feb. 2. What Tesla and SpaceX did after joining, and the tax math for a holder.",
-      "published": "2026-12-21T10:43:00+00:00"
+      "summary": "Anthropic (ANT) rose 12.8% to $155.07 on Friday, Dec 18, the day index funds bought ahead of its Nasdaq-100 entry; about 566 million shares traded, about $88 billion at the closing price against an estimated $19 billion of index buying. On Monday, its first day in the index, it closed 4.2% lower at $148.50.",
+      "published": "2026-12-22T11:10:17+00:00"
     },
     {
       "symbol": "JPM",
-      "title": "Microsoft’s CEO Asks Whether AI Is ‘Breaking More Things Than We’re Building’",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-asks-whether-ai-114422024.html",
-      "source": "24/7 Wall St.",
-      "summary": "Satya Nadella says AI has handed nation-state attack power to anyone with a message, and he wants frontier labs to change course. But Microsoft sells its own security model, so who benefits if his plan wins?",
-      "published": "2026-12-21T11:44:22+00:00"
-    },
-    {
-      "symbol": "JPM",
-      "title": "JPMorgan, Bernstein See AI Capex Boom Giving Way To Credit Discipline In 2027 — Meta, Google, Hyperscalers Better Placed To Reap Gain",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-bernstein-see-ai-capex-090418396.html",
-      "source": "Stocktwits",
-      "summary": "Both Wall Street firms said they expect AI to remain the dominant market narrative, but warned that AI financing is now pricier and far more selective.",
-      "published": "2026-12-21T09:04:18+00:00"
-    },
-    {
-      "symbol": "JPM",
-      "title": "JPMorgan picks top 7 European financial stocks for 2027",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-picks-top-7-european-065829574.html",
+      "title": "JP Morgan picks seven European internet stocks for 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jp-morgan-picks-seven-european-075944351.html",
       "source": "Investing.com",
-      "summary": "Investing.com -- JPMorgan named seven European diversified financials stocks as its preferred picks for 2027, favouring wealth platforms in continental Europe as higher interest rates are expected to support net interest income and resilient client flows.",
-      "published": "2026-12-21T06:58:29+00:00"
+      "summary": "Investing.com -- JPMorgan has named seven European internet stocks as its top picks for 2027, favouring companies with scope for earnings growth and potential acquisition activity as the sector faces continued pressure from artificial intelligence disruption and higher interest rates.",
+      "published": "2026-12-22T07:59:44+00:00"
     },
     {
       "symbol": "JPM",
-      "title": "JPMorgan Chase’s $32 Billion Cushion Against Bad Loans",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-32-billion-cushion-032002070.html",
+      "title": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
+      "url": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-co-bank-america-235137314.html",
+      "source": "MT Newswires",
+      "summary": "JPMorgan Chase & Co (JPM) and Bank of America Corp. (BAC) will keep their current surcharges for glo",
+      "published": "2026-12-21T23:51:37+00:00"
+    },
+    {
+      "symbol": "JPM",
+      "title": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html",
+      "source": "Investing.com",
+      "summary": "Investing.com -- The Federal Reserve announced Monday that it will cap 2027 capital surcharges for JPMorgan Chase & Co (NYSE:JPM) and Bank of America Corp (NYSE:BAC) at 2026 levels, sparing both lenders from scheduled increases next year. The temporary freeze keeps the additional buffer flat through Dec.",
+      "published": "2026-12-21T23:30:22+00:00"
+    },
+    {
+      "symbol": "JPM",
+      "title": "Elon Musk’s SpaceX Could Reach $500 in 2027, Says JPMorgan. Here’s the One Shift Behind the Call",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-spacex-could-reach-175901957.html",
+      "source": "24/7 Wall St.",
+      "summary": "SpaceX now earns more from AI compute than from rockets or Starlink, and one JPMorgan analyst thinks that pivot justifies a price far beyond what Wall Street expects. The math behind it hinges on a single bet Musk keeps repeating.",
+      "published": "2026-12-21T17:59:01+00:00"
+    },
+    {
+      "symbol": "TSLA",
+      "title": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 7.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ranking-best-magnificent-seven-stocks-115302283.html",
       "source": "Motley Fool",
-      "summary": "This financial giant appears ready for a weaker economy, and its reserves are only part of the reason.",
-      "published": "2026-12-21T03:20:02+00:00"
+      "summary": "Robotaxis and humanoid robots are exciting, but they're years from paying the bills while auto profits shrink.",
+      "published": "2026-12-22T11:53:02+00:00"
+    },
+    {
+      "symbol": "TSLA",
+      "title": "This Week In Energy Transition - Eranovum Expands Renewable EV Charging Across Europe",
+      "url": "https://finance.yahoo.com/energy/articles/week-energy-transition-eranovum-expands-113703022.html",
+      "source": "Simply Wall St.",
+      "summary": "Eranovum has launched a fully renewable energy-powered EV charging network operating across Spain, France, and Belgium, managed via the AMPECO platform. With over 1,500 charging points at more than 400 locations, Eranovum integrates photovoltaic generation, storage, and destination charging, revolutionizing the…",
+      "published": "2026-12-22T11:37:03+00:00"
+    },
+    {
+      "symbol": "TSLA",
+      "title": "Anthropic Fell 4.2% On Index Debut. SpaceX Lost 22%",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-fell-4-2-index-111017936.html",
+      "source": "Trefis",
+      "summary": "Anthropic (ANT) rose 12.8% to $155.07 on Friday, Dec 18, the day index funds bought ahead of its Nasdaq-100 entry; about 566 million shares traded, about $88 billion at the closing price against an estimated $19 billion of index buying. On Monday, its first day in the index, it closed 4.2% lower at $148.50.",
+      "published": "2026-12-22T11:10:17+00:00"
+    },
+    {
+      "symbol": "TSLA",
+      "title": "MP Materials Jumps On China’s Mineral Curbs, Then Fades",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-jumps-china-mineral-110021552.html",
+      "source": "Trefis",
+      "summary": "China has answered U.S. chip limits five times since 2023, each time with curbs on minerals such as gallium, graphite and rare earths. After those answers MP Materials rose a median 23% at its best within three months, yet was down a median 9.0% three months on, and three of the five ended the quarter lower.",
+      "published": "2026-12-22T11:00:21+00:00"
+    },
+    {
+      "symbol": "KO",
+      "title": "How Much Further Could Vita Coco Stock Fall?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/much-further-could-vita-coco-114031234.html",
+      "source": "Trefis",
+      "summary": "Vita Coco stock fell about 12% on Monday, December 21, its sharpest one-day drop of the past year. That leaves the coconut water company about a third below its highest close of the past year, reached in June. If you own it, the question now is how much further it could slide if the whole market turned down from here.",
+      "published": "2026-12-22T11:40:31+00:00"
+    },
+    {
+      "symbol": "KO",
+      "title": "Barron’s Jack Hough: Dividends Gave Rise to the Stock Market. Here’s Why Retirees Should Care in a Downturn",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/barron-jack-hough-dividends-gave-111705160.html",
+      "source": "24/7 Wall St.",
+      "summary": "When the VIX spiked past 35 in November, one type of retiree had no reason to sell. Barron's Jack Hough says boards quietly protect one shareholder payout above all others, and six long-running stocks put his claim to the test.",
+      "published": "2026-12-22T11:17:05+00:00"
+    },
+    {
+      "symbol": "KO",
+      "title": "Better Dividend Stock to Buy Before the End of the Year With $1,000: Coca-Cola or Realty Income?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/better-dividend-stock-buy-end-042002928.html",
+      "source": "Motley Fool",
+      "summary": "Both stocks provide good investment opportunities, but one appears better than the other.",
+      "published": "2026-12-22T04:20:02+00:00"
+    },
+    {
+      "symbol": "KO",
+      "title": "What Is Coca-Cola (KO) Planning With Its New Exclusive Sprite Launch?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coca-cola-ko-planning-exclusive-220654870.html",
+      "source": "Simply Wall St.",
+      "summary": "Coca-Cola (NYSE: KO) and Jack in the Box are launching Sprite Chill Smashberry as an exclusive fountain drink across the chain. The new Sprite Chill Smashberry flavor is scheduled to become a permanent Jack in the Box menu item nationwide starting in January.",
+      "published": "2026-12-21T22:06:54+00:00"
+    },
+    {
+      "symbol": "SOFI",
+      "title": "Prediction: A $10,000 Investment in SoFi Stock Will Be Worth This Much in 2031",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-sofi-005002840.html",
+      "source": "Motley Fool",
+      "summary": "It's lost more than half its value this year.",
+      "published": "2026-12-22T00:50:02+00:00"
+    },
+    {
+      "symbol": "SOFI",
+      "title": "Coinbase vs. SoFi: Why One of These Fintech Stocks Looks Like a Better Bet on the Future of Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-vs-sofi-why-one-002731479.html",
+      "source": "Motley Fool",
+      "summary": "Coinbase and SoFi are taking different approaches to reshaping financial services, but emerging opportunities in digital assets and a striking valuation gap could give one an advantage heading into 2027.",
+      "published": "2026-12-22T00:27:31+00:00"
+    },
+    {
+      "symbol": "SOFI",
+      "title": "SoFi Technologies (SOFI) Had a Brutal 2026. Here’s Why 2027 Could Be Different",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sofi-technologies-sofi-had-brutal-215300497.html",
+      "source": "TipRanks",
+      "summary": "SoFi Technologies (SOFI) had a brutal 2026, but I believe 2027 could look very different. After gaining 70% in 2025, the San Francisco, California-based fintech stock has fallen roughly 52% year-to-date through its December 18, 2026, close of $13.13, giving back all of those gains and then some, according to TipRanks…",
+      "published": "2026-12-21T21:53:00+00:00"
+    },
+    {
+      "symbol": "SOFI",
+      "title": "Should You Buy SoFi Stock at Its Lowest Price Since April 2025?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/buy-sofi-stock-lowest-price-132302742.html",
+      "source": "Motley Fool",
+      "summary": "The last time SoFi hit this price, it gained 181% over seven months.",
+      "published": "2026-12-21T13:23:02+00:00"
+    },
+    {
+      "symbol": "CEG",
+      "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html",
+      "source": "Yahoo Finance",
+      "summary": "Amazon bankrolls early work on 12 small reactors in Pennsylvania.",
+      "published": "2026-12-21T21:16:24+00:00"
+    },
+    {
+      "symbol": "CEG",
+      "title": "What Is Constellation Energy No Longer Telling You?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-no-longer-telling-182006043.html",
+      "source": "Trefis",
+      "summary": "Constellation Energy stock trades at about 2.8 times the company's sales over the past year, a little below the S&P 500 at 3.1 times. At that price you want to know what you are buying, and management now describes the business differently.",
+      "published": "2026-12-21T18:20:06+00:00"
+    },
+    {
+      "symbol": "CEG",
+      "title": "Could Vistra Actually Climb 47%? Or Is Bank of America Totally Wrong?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/could-vistra-actually-climb-47-180633757.html",
+      "source": "TIKR",
+      "summary": "Key TakeawaysBank of America raised its Vistra price target to $206 from $201 on Dec. 21 and kept its Buy rating.",
+      "published": "2026-12-21T18:06:33+00:00"
+    },
+    {
+      "symbol": "CEG",
+      "title": "What Would A Short Seller Say About NRG Energy?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/short-seller-nrg-energy-180019606.html",
+      "source": "Trefis",
+      "summary": "If you own NRG Energy, the past year has been painful. The stock lost about 27% with dividends counted while the S&P 500 gained about 10%, though the shares have edged up over the past three months as the index fell.",
+      "published": "2026-12-21T18:00:19+00:00"
+    },
+    {
+      "symbol": "MP",
+      "title": "MP Materials Jumps On China’s Mineral Curbs, Then Fades",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-jumps-china-mineral-110021552.html",
+      "source": "Trefis",
+      "summary": "China has answered U.S. chip limits five times since 2023, each time with curbs on minerals such as gallium, graphite and rare earths. After those answers MP Materials rose a median 23% at its best within three months, yet was down a median 9.0% three months on, and three of the five ended the quarter lower.",
+      "published": "2026-12-22T11:00:21+00:00"
+    },
+    {
+      "symbol": "MP",
+      "title": "UUUU Secures Monazite Supply: Can It Strengthen Its Rare Earth Business?",
+      "url": "https://finance.yahoo.com/energy/articles/uuuu-secures-monazite-supply-strengthen-150700033.html",
+      "source": "Zacks",
+      "summary": "Energy Fuels is adding monazite supply from Australia to support rare earth processing and its planned expansion across the magnet supply chain.",
+      "published": "2026-12-21T15:07:00+00:00"
+    },
+    {
+      "symbol": "MP",
+      "title": "MP vs. UUUU: Which Rare Earth Stock is a Better Pick Now?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mp-vs-uuuu-rare-earth-143000681.html",
+      "source": "Zacks",
+      "summary": "MP Material's rising NdPr output and magnet expansion contrast with Energy Fuels' uranium base, rare earth ambitions and heavier execution risks.",
+      "published": "2026-12-21T14:30:00+00:00"
     }
   ],
   "events": [
@@ -473,7 +529,7 @@
       "last_dividend_ex_date": "2026-10-06",
       "estimated_next_ex_date": "2027-01-05",
       "recommendation": "buy",
-      "target_consensus": 371.83334
+      "target_consensus": 369.95834
     },
     {
       "symbol": "TSLA",
@@ -523,7 +579,7 @@
       "last_dividend_ex_date": "2026-11-16",
       "estimated_next_ex_date": "2027-02-16",
       "recommendation": "buy",
-      "target_consensus": 333.41
+      "target_consensus": 334.45166
     },
     {
       "symbol": "SOFI",
@@ -536,10 +592,5 @@
       "target_consensus": 20.37727
     }
   ],
-  "issues": [
-    {
-      "source": "resultatkalender (Nasdaq)",
-      "detail": "TimeoutError: "
-    }
-  ]
+  "issues": []
 }
